@@ -14,7 +14,6 @@ import ViewListOutlined from '@mui/icons-material/ViewListOutlined';
 import ScienceOutlined from '@mui/icons-material/ScienceOutlined';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
-const unused = 1;
 
 const navItems = [
   { label: 'Dashboard', path: '/', icon: <DashboardOutlined /> },
@@ -64,7 +63,7 @@ export default function Layout({ children }: { children: ReactNode }) {
             sx={{ width: 80, height: 110, flexShrink: 0 }}
           />
           <Box sx={{ fontWeight: 800, fontSize: '1.3rem', color: 'text.primary', lineHeight: 1.2 }}>
-            Jenkins Plugin Modernizer Statistics TEST2
+            Jenkins Plugin Modernizer Statistics A1
           </Box>
         </Box>
         <Box sx={{ fontSize: '0.90rem', color: 'text.secondary', mt: 5, lineHeight: 1.4 }}>
