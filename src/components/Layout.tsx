@@ -15,7 +15,6 @@ import ScienceOutlined from '@mui/icons-material/ScienceOutlined';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 
-
 const navItems = [
   { label: 'Dashboard', path: '/', icon: <DashboardOutlined /> },
   { label: 'Plugins', path: '/plugins', icon: <ViewListOutlined /> },
