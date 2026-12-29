@@ -14,7 +14,7 @@ import ViewListOutlined from '@mui/icons-material/ViewListOutlined';
 import ScienceOutlined from '@mui/icons-material/ScienceOutlined';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
-const unused = 1;
+
 
 const navItems = [
   { label: 'Dashboard', path: '/', icon: <DashboardOutlined /> },
