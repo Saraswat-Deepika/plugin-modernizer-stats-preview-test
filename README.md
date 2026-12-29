@@ -57,3 +57,5 @@ npm run build         # type-check and production build
 - [Plugin Modernizer Tool](https://github.com/jenkins-infra/plugin-modernizer-tool) the CLI that modernizes plugins.
 - [metadata-plugin-modernizer](https://github.com/jenkins-infra/metadata-plugin-modernizer) the data repository this site reads from.
 - [OpenRewrite Documentation](https://docs.openrewrite.org/) the refactoring engine behind the modernizer tool.
+
+Testing PR preview workflow from an external contributor account.
